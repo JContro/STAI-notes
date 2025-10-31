@@ -1,0 +1,6 @@
+{
+  "date-format": "YYYY-MM-DD",
+  "time-format": "HH:mm",
+  "new-note-template": "Templates/{{title}}.md",
+  "new-note-folder": "Kanban board/Task Notes"
+}

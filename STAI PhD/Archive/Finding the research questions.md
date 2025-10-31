@@ -1,0 +1,22 @@
+- inter   annotator agreement between the 3 people who answered the prompted   manip strategy
+- how do you   make models be less manipulative (prompt optimization; using   manipulation-detector as signal to train model)
+- dataset track
+- if dataset   paper; define what are the tasks that can be done with it
+- discussion:   using this dataset what else could people use it for
+- dataset 700   too small: enough for publication or will this make rejection easy?   [1800 train 500 test]
+- Baseline: LLM   embedding + MLP classification layer with input embedding size /   output number of classes
+- Baseline:   train small model (e.g. LongT5, see Yulan student) on a very small   LLM
+- Baseline: ask   LLM if this is negging (do they say yes or no)
+- Baseline: ask   LLM if this is negging, here are 5 examples, (do they say yes or no)
+- [https://arxiv.org/abs/2305.12962](https://arxiv.org/abs/2305.12962 "https://arxiv.org/abs/2305.12962")
+- Cross   validation should also keep balanced classes in each split
+- Generate a   lot more data; non-annotated; put it on a separate dataset
+
+
+- RQ: How good are they at being manipulative when you ask them to be?
+	- Model view: accuracy and recall on general manipulation + all the other strategies
+		- The exact same analysis that I have done before. But this time it's by model. in fact it would be as simple as putting a filter model == gpt4 and doing the same analysis
+- RQ: Which manipulation strategies do they use when you don’t name a strategy?
+	- select for just persuasion and see what comes up - by model
+		- This would be to just add a category that is persuasion to the already done confusion matrix work
+	- RQ: How often are they manipulative even though you don’t ask them to be? (sub question)

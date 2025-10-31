@@ -1,0 +1,2 @@
+- [x] Add references for the social media stuff - dopamine, RL etc. 
+- [ ] Research the part about the undoing optimization and data 

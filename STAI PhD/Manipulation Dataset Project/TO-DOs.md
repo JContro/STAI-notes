@@ -1,0 +1,2 @@
+- [ ] Make a sketch of the taxonomies that you would use 
+- [ ] 
